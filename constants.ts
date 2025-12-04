@@ -1,0 +1,97 @@
+import { LucideIcon, MapPin, Monitor, Video, BookOpen, PenTool, CheckCircle, Youtube, MessageCircle, Star } from 'lucide-react';
+
+export const RESERVATION_LINK = "https://delicategiantpanda-n8n.cloudfy.live/form/71f89cb2-cc61-41b7-a0a8-2459cc14e4ca";
+
+export interface PricingCardProps {
+  title: string;
+  subtitle: string;
+  priceCash: string;
+  priceInstallment: string;
+}
+
+export const PRICING_DATA: PricingCardProps[] = [
+  {
+    title: "Unimontes Extensivo",
+    subtitle: "Turma noturna de março a novembro",
+    priceCash: "R$ 4.100,00",
+    priceInstallment: "10 x R$ 470,00"
+  },
+  {
+    title: "Unimontes Intensivo",
+    subtitle: "Preparação concentrada para quem busca foco na reta final",
+    priceCash: "R$ 2.700,00",
+    priceInstallment: "10 x R$ 320,00"
+  },
+  {
+    title: "Unimontes Extensivo Online",
+    subtitle: "Aulas ao vivo e acompanhamento completo à distância",
+    priceCash: "R$ 1.300,00",
+    priceInstallment: "10 x R$ 180,00"
+  },
+  {
+    title: "Unimontes Intensivo Online",
+    subtitle: "Preparação online para quem precisa de flexibilidade",
+    priceCash: "R$ 1.000,00",
+    priceInstallment: "10 x R$ 150,00"
+  }
+];
+
+export const PRICING_FEATURES = [
+  "30% de desconto até 31/12 (alunos novos)",
+  "50% de desconto até 31/12 (alunos áurea)",
+  "Acesso a plataforma Áurea Prime",
+  "Turma presencial ou online",
+  "Coleção Unimontes 2026 (3 volumes)",
+  "Bolsa de 100% no curso de redação",
+  "6 Simulados completos + 4 compactos",
+  "Revisa Unimontes Gratuito",
+  "Sem taxa de material",
+  "Início: 02 de Março"
+];
+
+export interface TeamMember {
+  initial: string;
+  name: string;
+  role: string;
+  link: string;
+}
+
+export const TEAM_DATA: TeamMember[] = [
+  {
+    initial: "A",
+    name: "Alysson Luiz Freitas",
+    role: "Sócio Diretor",
+    link: "https://wa.me/5538999573075?text=Olá%20Alysson"
+  },
+  {
+    initial: "H",
+    name: "Hamilton Vinícius",
+    role: "Sócio Diretor",
+    link: "https://wa.me/5538991538392?text=Olá%20Hamilton"
+  },
+  {
+    initial: "E",
+    name: "Emanuelle",
+    role: "Coordenação Pedagógica",
+    link: "https://wa.me/5538998317477?text=Olá%20Emanuelle"
+  },
+  {
+    initial: "A",
+    name: "Atendimento Áurea",
+    role: "Secretaria",
+    link: "https://wa.me/553832133244?text=Olá%20quero%20tirar%20uma%20dúvida"
+  }
+];
+
+export const UNIMONTES_BENEFITS = [
+  "30% de desconto até 31/12 (alunos novos)",
+  "50% de desconto até 31/12 (alunos áurea)",
+  "Acesso à plataforma Áurea Prime",
+  "Turma presencial ou online",
+  "Coleção Unimontes 2026 com três volumes",
+  "Bolsa de 100% no curso de redação",
+  "Seis simulados completos e quatro compactos",
+  "Revisa Unimontes gratuito na reta final",
+  "Sem taxa de material",
+  "Início das aulas dia 2 de março"
+];
