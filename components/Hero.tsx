@@ -31,7 +31,7 @@ const Hero: React.FC = () => {
           </p>
 
           <Button href={RESERVATION_LINK} variant="primary" className="text-lg px-10 py-4" icon={<ChevronRight size={20} />}>
-            Reservar vaga com desconto
+            Reservar vaga com o desconto especial
           </Button>
         </div>
       </div>

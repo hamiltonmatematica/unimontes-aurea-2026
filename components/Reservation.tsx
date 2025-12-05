@@ -21,7 +21,6 @@ const Reservation: React.FC = () => {
                 </p>
                 <ul className="text-gray-300 text-xl mb-10 space-y-1">
                   <li>30% de desconto até 31/12 para alunos novos</li>
-                  <li>50% de desconto até 31/12 para alunos Áurea</li>
                 </ul>
 
             <Button href={RESERVATION_LINK} variant="primary" className="text-lg px-12 py-5" icon={<ArrowRight />}>

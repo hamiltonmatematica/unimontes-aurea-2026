@@ -3,8 +3,8 @@ import { BookOpen, PenTool, FileCheck, CalendarCheck, RefreshCw, Layers } from '
 import SectionHeader from './SectionHeader';
 
 const benefits = [
-  { icon: <BookOpen />, text: "Material gratuito sem taxa" },
-  { icon: <PenTool />, text: "Curso de redação com bolsa de 100 por cento" },
+  { icon: <BookOpen />, text: "Material completo sem taxa extra" },
+  { icon: <PenTool />, text: "Curso de redação com bolsa de 100%" },
   { icon: <FileCheck />, text: "Simulados completos e compactos focados na banca Unimontes" },
   { icon: <CalendarCheck />, text: "Diagnóstico Áurea Unimontes em fevereiro" },
   { icon: <RefreshCw />, text: "Revisa Unimontes gratuito nas duas semanas que antecedem a prova" },

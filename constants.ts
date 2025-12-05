@@ -38,7 +38,6 @@ export const PRICING_DATA: PricingCardProps[] = [
 
 export const PRICING_FEATURES = [
   "30% de desconto até 31/12 (alunos novos)",
-  "50% de desconto até 31/12 (alunos áurea)",
   "Acesso a plataforma Áurea Prime",
   "Turma presencial ou online",
   "Coleção Unimontes 2026 (3 volumes)",
@@ -85,12 +84,11 @@ export const TEAM_DATA: TeamMember[] = [
 
 export const UNIMONTES_BENEFITS = [
   "30% de desconto até 31/12 (alunos novos)",
-  "50% de desconto até 31/12 (alunos áurea)",
   "Acesso à plataforma Áurea Prime",
   "Turma presencial ou online",
   "Coleção Unimontes 2026 com três volumes",
   "Bolsa de 100% no curso de redação",
-  "Seis simulados completos e quatro compactos",
+  "6 simulados completos e 4 compactos",
   "Revisa Unimontes gratuito na reta final",
   "Sem taxa de material",
   "Início das aulas dia 2 de março"
