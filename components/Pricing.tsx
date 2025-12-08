@@ -44,10 +44,10 @@ const Pricing: React.FC = () => {
                 </div>
 
                 <div className="space-y-3">
-                  <Button href={RESERVATION_LINK} variant="primary" className="w-full text-sm">
+                  <Button href={card.linkCash} variant="primary" className="w-full text-sm">
                     Quero à vista
                   </Button>
-                  <Button href={RESERVATION_LINK} variant="secondary" className="w-full text-sm">
+                  <Button href={card.linkInstallment} variant="secondary" className="w-full text-sm">
                     Quero parcelar
                   </Button>
                 </div>

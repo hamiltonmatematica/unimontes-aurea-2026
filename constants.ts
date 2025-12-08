@@ -7,6 +7,8 @@ export interface PricingCardProps {
   subtitle: string;
   priceCash: string;
   priceInstallment: string;
+  linkCash: string;
+  linkInstallment: string;
 }
 
 export const PRICING_DATA: PricingCardProps[] = [
@@ -14,25 +16,33 @@ export const PRICING_DATA: PricingCardProps[] = [
     title: "Unimontes Extensivo",
     subtitle: "Turma noturna de março a novembro",
     priceCash: "R$ 4.100,00",
-    priceInstallment: "10 x R$ 470,00"
+    priceInstallment: "10 x R$ 470,00",
+    linkCash: "https://www.asaas.com/c/vqoqnet5mmsyfuiq",
+    linkInstallment: "https://www.asaas.com/c/6s04wtohz8a8m8fh"
   },
   {
     title: "Unimontes Intensivo",
     subtitle: "Preparação concentrada para quem busca foco na reta final",
     priceCash: "R$ 2.700,00",
-    priceInstallment: "10 x R$ 320,00"
+    priceInstallment: "10 x R$ 320,00",
+    linkCash: "https://www.asaas.com/c/8x6egr7s4j6sroe9",
+    linkInstallment: "https://www.asaas.com/c/42kvf3t5j627j3ms"
   },
   {
     title: "Unimontes Extensivo Online",
     subtitle: "Aulas ao vivo e acompanhamento completo à distância",
     priceCash: "R$ 1.300,00",
-    priceInstallment: "10 x R$ 180,00"
+    priceInstallment: "10 x R$ 180,00",
+    linkCash: "https://www.asaas.com/c/e4pd5tab9whc8tvl",
+    linkInstallment: "https://www.asaas.com/c/qejs8iuar6chvy9j"
   },
   {
     title: "Unimontes Intensivo Online",
     subtitle: "Preparação online para quem precisa de flexibilidade",
     priceCash: "R$ 1.000,00",
-    priceInstallment: "10 x R$ 150,00"
+    priceInstallment: "10 x R$ 150,00",
+    linkCash: "https://www.asaas.com/c/cjzzzb08mc7snu45",
+    linkInstallment: "https://www.asaas.com/c/i71xz6q68lwnb62c"
   }
 ];
 
