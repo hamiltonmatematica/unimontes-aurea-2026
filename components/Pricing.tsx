@@ -45,10 +45,10 @@ const Pricing: React.FC = () => {
 
                 <div className="space-y-3">
                   <Button href={card.linkCash} variant="primary" className="w-full text-sm">
-                    Quero à vista com 30% de desconto
+                    Quero à vista com 22% de desconto
                   </Button>
                   <Button href={card.linkInstallment} variant="secondary" className="w-full text-sm">
-                    Quero parcelado com 30% de desconto
+                    Quero parcelado com 22% de desconto
                   </Button>
                 </div>
 
