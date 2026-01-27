@@ -2,9 +2,11 @@ import React from 'react';
 import SectionHeader from './SectionHeader';
 import { PRICING_DATA, PRICING_FEATURES, RESERVATION_LINK } from '../constants';
 import Button from './Button';
-import { Star, CheckCircle2 } from 'lucide-react';
+import { Star, CheckCircle2, MessageCircle } from 'lucide-react';
 
 const Pricing: React.FC = () => {
+  const whatsappLink = "https://wa.me/5538999573075?text=Olá!%20Eu%20estava%20na%20página%20do%20Áurea%20e%20gostaria%20de%20fazer%20uma%20negociação";
+
   return (
     <section className="py-20 bg-gray-50" id="precos">
       <div className="container mx-auto px-6">
@@ -45,25 +47,28 @@ const Pricing: React.FC = () => {
 
                 <div className="space-y-3">
                   <Button href={card.linkCash} variant="primary" className="w-full text-sm">
-                    Quero à vista com 22% de desconto
+                    QUERO À VISTA
                   </Button>
                   <Button href={card.linkInstallment} variant="secondary" className="w-full text-sm">
-                    Quero parcelado com 22% de desconto
+                    QUERO PARCELADO
                   </Button>
-                </div>
-
-                {/* The discount info is already covered in the feature list, but keeping the highlighted footer for emphasis on specific percentages if needed. 
-                    However, since it's redundant with lines 6/7 of PRICING_FEATURES, we can keep it as a summary or visual highlight. */}
-                <div className="mt-6 pt-6 border-t border-gray-100">
-                  <div className="flex items-center gap-2 mb-2">
-                    <Star size={14} className="text-tangerine fill-tangerine" />
-                    <p className="text-xs font-bold text-tangerine uppercase tracking-wide">Promoção de Lançamento</p>
-                  </div>
-                  <p className="text-xs text-gray-600 mb-1">Confira os descontos aplicáveis para novos alunos e alunos Áurea na lista acima.</p>
                 </div>
               </div>
             </div>
           ))}
+        </div>
+
+        {/* Negociações Especiais */}
+        <div className="mt-12 text-center">
+          <a
+            href={whatsappLink}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-3 px-8 py-4 bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white font-bold text-lg rounded-full shadow-lg hover:shadow-xl transform hover:scale-[1.02] transition-all duration-300"
+          >
+            <MessageCircle size={24} />
+            NEGOCIAÇÕES ESPECIAIS CLIQUE AQUI
+          </a>
         </div>
       </div>
     </section>
