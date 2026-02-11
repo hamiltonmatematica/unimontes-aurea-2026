@@ -1,6 +1,6 @@
 import { LucideIcon, MapPin, Monitor, Video, BookOpen, PenTool, CheckCircle, Youtube, MessageCircle, Star } from 'lucide-react';
 
-export const RESERVATION_LINK = "https://delicategiantpanda-n8n.cloudfy.live/form/71f89cb2-cc61-41b7-a0a8-2459cc14e4ca";
+export const RESERVATION_LINK = "https://bit.ly/unimontesdesempenho";
 
 export interface PricingCardProps {
   title: string;
